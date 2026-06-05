@@ -1,13 +1,12 @@
-import React from 'react'
+import React from "react";
+import Navbar from "./components/layout/Navbar";
 
 const App = () => {
   return (
-   <>
-    <div>
-      <h1 className='text-4xl font-bold text-center mt-10'>Hello world</h1>
-    </div>
-   </>
-  )
-}
+    <>
+      <Navbar />
+    </>
+  );
+};
 
-export default App
+export default App;
